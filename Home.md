@@ -23,5 +23,10 @@ Some of the fields in which it is used are:
 * Prestige, nuclear power plant cleanup
 
 ## Execises
-* Vacuum_cleaner:
+  You can access the blog of each practice by clicking on its name
+
+* [Vacuum_cleaner](https://github.com/ana-martinezal2021/Robotica_movil/wiki/Vacuum_cleaner):
+
+  This is the link to the statement of the first practice:
 [Exercise statement](https://jderobot.github.io/RoboticsAcademy/exercises/MobileRobots/vacuum_cleaner) 
+
