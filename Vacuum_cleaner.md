@@ -18,4 +18,4 @@ My algorithm is based on a state machine composed of the following 4 states:
 * **State 0** [_Spiral_]: 
 * **State 1** [_Reverse_]:
 * **State 2** [_Turn_]:
-* **State 3** [_Fordware_]:
+* **State 3** [_Fordward_]:
