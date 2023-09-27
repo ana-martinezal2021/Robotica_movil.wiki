@@ -23,3 +23,5 @@ My algorithm is based on a state machine composed of the following 4 states:
 ![Diagrama_de_estados_1](https://github.com/ana-martinezal2021/Robotica_movil/assets/92941166/2faf3896-55d3-49b6-91cb-bb159d9af92e)
 
 ## Peculiarities
+
+## Simulation in Unibotics
