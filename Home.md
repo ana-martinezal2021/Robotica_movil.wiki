@@ -30,3 +30,7 @@ Some of the fields in which it is used are:
   This is the link to the statement of the first practice:
 [Exercise statement](https://jderobot.github.io/RoboticsAcademy/exercises/MobileRobots/vacuum_cleaner) 
 
+* Follow_line:
+
+  This is the link to the statement: [Exercise statement](https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/follow_line/)
+
