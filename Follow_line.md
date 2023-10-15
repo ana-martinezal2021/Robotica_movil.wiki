@@ -11,7 +11,7 @@ The goal of this exercise is to perform a PID reactive control capable of follow
 ## Development
 Before entering the main loop of the program, I have defined a series of functions that I will implement later. These are:
 
-* 
+* _image_processing(image)_: 
 
 ## Peculiarities
 
