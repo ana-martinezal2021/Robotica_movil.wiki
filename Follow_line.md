@@ -15,7 +15,8 @@ Before entering the main loop of the program, I have defined a series of functio
 
 ## Peculiarities
 
-During the development of the practice, as usual, I had to test speeds and detection ranges of the laser in order to achieve an optimal result.
+During the development of the practice due to the use of PIDs, I had to test values for constants until finding the right ones. On the other hand, in order to obtain the center of the line and thus be able to compare it with the center of the image, I initially tried using cv2.moments. This uses moments to calculate the center of an outline that in our case would be the red line. However, when trying to distinguish between a straight and a curve, I was complicated because I could not get the center in the farthest part of the line to be able to anticipate. That’s why I decided to manually calculate it so I could do it further down the line.
+
 ## Simulation in Unibotics
 
 In this section, I show a small sample video of its operation:
