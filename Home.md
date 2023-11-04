@@ -34,7 +34,7 @@ Some of the fields in which it is used are:
 
   This is the link to the statement: [Exercise statement](https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/follow_line/)
 
-* [Obstacle_avoidance](https://github.com/ana-martinezal2021/Robotica_movil/wiki/Follow_line):
+* [Obstacle_avoidance](https://github.com/ana-martinezal2021/Robotica_movil/wiki/Obstacle_avoidance):
 
   This is the link to the statement: [Exercise statement](https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/obstacle_avoidance)
 
