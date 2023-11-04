@@ -1,3 +1,6 @@
+
+![F1_p3](https://github.com/ana-martinezal2021/Robotica_movil/assets/92941166/7cb6e354-ca94-4035-a6f2-6b21944c292c)
+
 ## Goal
 The goal of this exercise is to perform a PID reactive control capable of following the line painted in the middle of the road of a racing circuit.. That is, using the programmed algorithm that we are going to have to create using the Unibotics application, where we will have 4 windows:
  * To program the code
