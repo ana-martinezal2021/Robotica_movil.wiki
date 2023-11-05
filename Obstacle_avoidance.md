@@ -39,3 +39,8 @@ To add that in order to make the route run more smoothly I conditioned the targe
 ## Simulation in Unibotics
 
 In this section, I show a small sample video of its operation:
+
+
+https://github.com/ana-martinezal2021/Robotica_movil/assets/92941166/6645047a-9249-439f-8cae-b719326bbbc1
+
+
