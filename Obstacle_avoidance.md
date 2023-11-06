@@ -1,5 +1,5 @@
 
-![F1_p3](https://github.com/ana-martinezal2021/Robotica_movil/assets/92941166/7cb6e354-ca94-4035-a6f2-6b21944c292c)
+![undefined - Imgur](https://github.com/ana-martinezal2021/Robotica_movil/assets/92941166/c98a6620-68ac-46ac-a953-f1a167366491)
 
 ## Goal
 The objective of this practice is to implement the logic of the VFF navigation algorithm.
