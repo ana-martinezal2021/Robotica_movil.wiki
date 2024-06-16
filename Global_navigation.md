@@ -29,9 +29,11 @@ The most important problems in the development of the code were the following:
 ## Simulation in Unibotics
 Below I show two simulations at two different points on the map to demonstrate cab operation with gradient-based global navigation.
 
-https://github.com/ana-martinezal2021/Robotica_movil/assets/92941166/6b7e44cc-d2d9-4602-9656-c092222dd19e
+https://github.com/ana-martinezal2021/Robotica_movil/assets/92941166/e3ee80cf-3e29-432a-8b18-0d9739063dd6
 
 
-https://github.com/ana-martinezal2021/Robotica_movil/assets/92941166/20cf8bea-0371-4118-9275-f9955063152c
+https://github.com/ana-martinezal2021/Robotica_movil/assets/92941166/a8b4388a-e59e-4138-9134-f98fd7ca6488
+
+
 
 
