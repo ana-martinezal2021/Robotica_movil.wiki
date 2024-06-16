@@ -27,3 +27,11 @@ The most important problems in the development of the code were the following:
 - Inverting the coordinates due to the car axes in Gazebo not complying with REP103 or passing the coordinates several times from the map model to the Gazebo world and vice versa.
 
 ## Simulation in Unibotics
+Below I show two simulations at two different points on the map to demonstrate cab operation with gradient-based global navigation.
+
+https://github.com/ana-martinezal2021/Robotica_movil/assets/92941166/6b7e44cc-d2d9-4602-9656-c092222dd19e
+
+
+https://github.com/ana-martinezal2021/Robotica_movil/assets/92941166/20cf8bea-0371-4118-9275-f9955063152c
+
+
